@@ -7,7 +7,7 @@
   <img
     src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,48:1E3A8A,100:0891B2&text=PREM%20MAHANTESH%20JAVALI&fontSize=38&fontColor=F8FAFC&fontAlignY=36&desc=M.Tech%20Artificial%20Intelligence%20%7C%20Applied%20AI%2FML%20Developer&descAlignY=58&animation=fadeIn"
     width="100%"
-    alt="Prem Mahantesh Javali — M.Tech Artificial Intelligence and Applied AI/ML Developer"
+    alt="Prem Mahantesh Javali — M.Tech in Artificial Intelligence and Applied AI/ML Developer"
   />
 </p>
 
