@@ -126,8 +126,6 @@ These are the five projects I'd like you to see first — in the order I want th
 
 ## `03` &nbsp; My technology canvas
 
-A visual snapshot of the technologies present in my repositories — grouped by the kind of work I use them for.
-
 ### Programming & interface engineering
 
 <p align="center">
