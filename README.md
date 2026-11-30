@@ -29,11 +29,7 @@ I like taking ideas beyond notebooks and prototypes: understanding the problem, 
     </td>
     <td align="center" width="33%">
       <strong>B.E. · Computer Science & Engineering</strong><br />
-      <sub>Completed · June 2026</sub>
-    </td>
-    <td align="center" width="33%">
-      <strong>9.423 / 10</strong><br />
-      <sub>B.E. CGPA</sub>
+      <sub>Completed · 2022-2026</sub>
     </td>
   </tr>
 </table>
@@ -101,8 +97,6 @@ These are the five projects I want visitors to explore first, in the order that 
 > **FraudShield evaluation note:** the reported metrics come from a temporal test split of the synthetic PaySim dataset. They are project evaluation results, not evidence of performance on real banking transactions or a basis for real financial decisions.
 
 ## Skills & technologies
-
-The categories and visual language below follow the skills section of my [portfolio website](https://premjavali05.github.io/premjavali/). Brand logos use Devicon/Simple Icons; conceptual skills use compact icons, just as they do in the portfolio.
 
 ### 01 · Foundations — Programming & Data
 
