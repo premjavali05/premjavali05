@@ -1,175 +1,224 @@
-<div align="center">
+<!-- =========================================================
+     PREM M. JAVALI | GITHUB PROFILE README
+     Profile repository: https://github.com/premjavali05
+     ========================================================= -->
 
-# Hey, I'm Prem M. Javali 👋
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,48:1E3A8A,100:0891B2&text=PREM%20MAHANTESH%20JAVALI&fontSize=38&fontColor=F8FAFC&fontAlignY=36&desc=M.Tech%20Artificial%20Intelligence%20%7C%20Applied%20AI%2FML%20Developer&descAlignY=58&animation=fadeIn"
+    width="100%"
+    alt="Prem Mahantesh Javali — M.Tech Artificial Intelligence and Applied AI/ML Developer"
+  />
+</p>
 
-### M.Tech in Artificial Intelligence · Aspiring AI Engineer
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=I+turn+ideas+into+working+software.;Applied+AI+%7C+Machine+Learning+%7C+Computer+Vision;LLM-powered+applications+%7C+Full-stack+development;Build.+Experiment.+Measure.+Improve."
+      alt="Animated introduction: applied AI, machine learning, computer vision and full-stack development"
+    />
+  </a>
+</p>
 
-**I turn ideas into useful technology — from machine learning and LLM-powered tools to full-stack applications that solve real-world problems.**
+<p align="center">
+  <a href="https://premjavali05.github.io/premjavali/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/prem-javali"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Prem_Javali/"><img src="https://img.shields.io/badge/LEETCODE-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:javaliprem123@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0B1420?style=for-the-badge&logo=googlechrome&logoColor=white)](https://premjavali05.github.io/premjavali/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prem-javali)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/premjavali05)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Prem_Javali/)
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=premjavali05&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
 ---
 
-## A little about me
+## `01` &nbsp; The person behind the commits
 
-I'm a Computer Science graduate pursuing an **M.Tech in Artificial Intelligence at REVA University, Bengaluru**. I enjoy working at the intersection of machine learning, computer vision, Generative AI, and software development.
+I'm **Prem Mahantesh Javali**, an **M.Tech student in Artificial Intelligence at REVA University, Bengaluru**, and a developer interested in the space where AI meets useful software.
 
-I like taking ideas beyond notebooks and prototypes: understanding the problem, building the underlying workflow, connecting the right tools, and delivering an application that people can interact with. My projects range from fraud-risk scoring and manuscript intelligence to monument exploration and civic issue reporting.
+I enjoy taking a problem from idea to implementation: exploring data, experimenting with models, integrating AI services, and building an interface that people can actually use. My public work spans **machine learning, computer vision, OCR, language workflows, and full-stack applications**.
+
+I care about more than getting a model to run. I want to understand what it gets right, where it can fail, and how to turn the result into something practical.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-Applied%20AI%20%26%20ML-0F766E?style=flat-square" alt="Applied AI and ML" />
+  <img src="https://img.shields.io/badge/INTERESTS-Computer%20Vision%20%7C%20NLP-1D4ED8?style=flat-square" alt="Computer vision and NLP" />
+  <img src="https://img.shields.io/badge/BUILDING-End--to--end%20applications-7C3AED?style=flat-square" alt="End to end applications" />
+</p>
+
+## `02` &nbsp; Selected work
+
+These are the five projects I'd like you to see first — in the order I want them featured.
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <strong>M.Tech · Artificial Intelligence</strong><br />
-      <sub>REVA University · 2026–2028</sub>
+    <td width="50%" valign="top">
+      <h3>01 · Personal Portfolio</h3>
+      <p><strong>A home for my work, experiments and engineering journey.</strong></p>
+      <p>A responsive developer portfolio built with React and Vite, with motion-led interactions and a clean project-first presentation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+      </p>
+      <p>
+        <a href="https://premjavali05.github.io/premjavali/"><strong>↗ Live portfolio</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/premjavali05/premjavali"><strong>Source code</strong></a>
+      </p>
     </td>
-    <td align="center" width="33%">
-      <strong>B.E. · Computer Science & Engineering</strong><br />
-      <sub>Completed · 2022-2026</sub>
+    <td width="50%" valign="top">
+      <h3>02 · FraudShield</h3>
+      <p><strong>From transaction data to an explainable review signal.</strong></p>
+      <p>An end-to-end ML prototype covering data exploration, feature engineering, class-imbalance handling, model evaluation, inference and prediction history.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+      </p>
+      <p><strong>Temporal test results:</strong> ROC-AUC 0.9988 · Precision 91.59% · Recall 83.55% · F1 87.39%.</p>
+      <p><a href="https://fraudshield-ml-project.streamlit.app/"><strong>↗ Live demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/premjavali05/fraudshield"><strong>Source code</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · Sanskrit Manuscripts</h3>
+      <p><strong>Making manuscript text more accessible with OCR and language AI.</strong></p>
+      <p>A Devanagari manuscript workflow that extracts text, applies AI-assisted Sanskrit text cleaning, and translates content into Indian languages.</p>
+      <p>
+        <img src="https://img.shields.io/badge/EasyOCR-4169E1?style=flat-square" alt="EasyOCR" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+        <img src="https://img.shields.io/badge/Mistral_AI-FF7000?style=flat-square" alt="Mistral AI" />
+        <img src="https://img.shields.io/badge/IndicTrans2-0F766E?style=flat-square" alt="IndicTrans2" />
+      </p>
+      <p><a href="https://github.com/premjavali05/Sanskrit_Manuscripts"><strong>↗ Explore repository</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Monument Recognition</h3>
+      <p><strong>Explore a landmark through an image — then hear its story.</strong></p>
+      <p>A vision-enabled app that generates monument information from a name or image, translates the result into Kannada, and creates English and Kannada audio narration.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Mistral%20Pixtral-FF7000?style=flat-square" alt="Mistral Pixtral" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+        <img src="https://img.shields.io/badge/gTTS-4285F4?style=flat-square" alt="Google Text to Speech" />
+      </p>
+      <p><a href="https://monument-recognition1.streamlit.app/"><strong>↗ Live demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/premjavali05/Monument_Recognition"><strong>Source code</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>05 · Infra-Alert</h3>
+      <p><strong>Report civic issues. Track progress. Build better communities.</strong></p>
+      <p>A civic grievance reporting and resolution platform. Citizens can submit issues with images and geolocation, track status, and download reports; authorities get a focused workflow to review and resolve complaints.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      </p>
+      <a href="https://github.com/premjavali05/Infra_Alert"><strong>↗ Explore repository</strong></a>
     </td>
   </tr>
 </table>
 
-**A few milestones:** IEEE-published research work · Second-place hackathon finish · Hands-on AI/ML and full-stack projects.
+<sub><strong>FraudShield evaluation note:</strong> the reported metrics come from a synthetic PaySim dataset and a temporal test partition. FraudShield is an educational research prototype, not a production banking or transaction-decision system.</sub>
 
-## What I'm building
+## `03` &nbsp; My technology canvas
 
-- **Applied AI/ML:** developing and evaluating models for practical prediction and classification tasks.
-- **Generative AI & NLP:** integrating LLMs into useful workflows, from text understanding to AI-assisted applications.
-- **Computer vision & OCR:** extracting and interpreting information from images and scanned documents.
-- **End-to-end applications:** connecting interfaces, APIs, model inference, databases, and deployment.
+A visual snapshot of the technologies present in my repositories — grouped by the kind of work I use them for.
 
-## Featured projects
+### Programming & interface engineering
 
-These are the five projects I want visitors to explore first, in the order that best represents my work.
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,html,css,react,vite&perline=6" alt="Python, JavaScript, HTML, CSS, React and Vite" /></a>
+</p>
+
+### Machine learning & computer vision
+
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv&perline=4" alt="scikit-learn, TensorFlow, PyTorch and OpenCV" /></a>
+</p>
+
+### APIs, backend & data
+
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres&perline=4" alt="Node.js, Express, FastAPI, Flask and PostgreSQL" /></a>
+</p>
+
+### AI application ecosystem & developer tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Mistral_AI-FF7000?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral AI" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+## `04` &nbsp; Experience, research & outcomes
 
 <table>
   <tr>
-    <td align="center" width="7%"><h2>01</h2></td>
+    <td width="26%"><strong>AI/ML Intern</strong><br/>Edunet Foundation<br/><sub>Dec 2024 – Jan 2025</sub></td>
     <td>
-      <h3><a href="https://github.com/premjavali05/premjavali">Personal Portfolio</a></h3>
-      <p>A central showcase of my technical journey, projects, research, experience, and areas of focus — designed to make my work easy to explore.</p>
-      <p><a href="https://premjavali05.github.io/premjavali/">↗ View live portfolio</a></p>
-      <sub><strong>Focus:</strong> React · Vite · JavaScript · Framer Motion · Responsive UI</sub>
+      <strong>Applied machine learning projects</strong><br/>
+      • Built an SMS spam classifier using NLP, TF-IDF and text preprocessing — <strong>97.09% reported accuracy</strong>.<br/>
+      • Trained a MobileNetV2 plant-disease classifier across <strong>38 classes</strong> — <strong>97.35% reported test accuracy</strong>.
     </td>
   </tr>
   <tr>
-    <td align="center"><h2>02</h2></td>
+    <td><strong>IEEE Conference Presenter</strong><br/><sub>Research presentation</sub></td>
     <td>
-      <h3><a href="https://github.com/premjavali05/fraudshield">FraudShield — Financial Transaction Fraud Risk Scoring</a></h3>
-      <p>An end-to-end machine-learning application that scores synthetic financial transactions and flags cases for review. The workflow covers data inspection, feature engineering, class-imbalance handling, model evaluation, inference, and an interactive Streamlit dashboard.</p>
-      <p><a href="https://fraudshield-ml-project.streamlit.app/">↗ Try the live demo</a></p>
-      <sub><strong>Reported temporal-test metrics:</strong> ROC-AUC 0.9988 · Fraud F1-score 87.39%</sub><br />
-      <sub><strong>Stack:</strong> Python · Pandas · NumPy · Scikit-learn · Streamlit · FastAPI · SQLite</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><h2>03</h2></td>
-    <td>
-      <h3><a href="https://github.com/premjavali05/Sanskrit_Manuscripts">Sanskrit Manuscripts — TimeLens</a></h3>
-      <p>An AI-assisted manuscript intelligence workflow focused on extracting Sanskrit text from scanned manuscript images, refining OCR output, and translating the extracted content into modern languages.</p>
-      <sub><strong>Focus:</strong> Python · OCR · OpenCV · EasyOCR · LLM integration · Indic language processing</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><h2>04</h2></td>
-    <td>
-      <h3><a href="https://github.com/premjavali05/Monument_Recognition">Monument Recognition & History</a></h3>
-      <p>A Streamlit application that explores historical monuments from a name or uploaded image. It uses Mistral's vision-language model to generate information, with English-to-Kannada translation and English/Kannada audio narration.</p>
-      <sub><strong>Focus:</strong> Python · Streamlit · Mistral AI · Image understanding · Translation · Text-to-speech</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><h2>05</h2></td>
-    <td>
-      <h3><a href="https://github.com/premjavali05/Infra_Alert">Infra-Alert — Civic Issue Reporting</a></h3>
-      <p>A civic grievance platform where citizens can report infrastructure issues with images and location details, track complaint progress, and view resolution evidence. The application includes separate citizen and authority workflows.</p>
-      <p><a href="https://doi.org/10.1109/INCSST64791.2025.11210297">↗ Read the IEEE-published research paper</a></p>
-      <sub><strong>Stack:</strong> React · Vite · Node.js · Express · PostgreSQL · Geolocation · Cloudinary</sub>
+      Presented research on <strong>“A Web-Based Public Grievance Redressal System with Image and Geolocation Support.”</strong>
     </td>
   </tr>
 </table>
 
-> **FraudShield evaluation note:** the reported metrics come from a temporal test split of the synthetic PaySim dataset. They are project evaluation results, not evidence of performance on real banking transactions or a basis for real financial decisions.
+## `05` &nbsp; Education
 
-## Skills & technologies
+| Programme | Institution | Timeline |
+|:--|:--|:--|
+| **M.Tech · Artificial Intelligence** | REVA Academy for Corporate Excellence (RACE), REVA University | Nov 2026 – 2028 (expected) |
+| **B.E. · Computer Science & Engineering** | Jain College of Engineering and Research | 2022 – 2026 · **9.423 / 10 CGPA** |
 
-### 01 · Foundations — Programming & Data
+## `06` &nbsp; GitHub activity
 
-<table>
-  <tr>
-    <td align="center" width="14%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" width="38" height="38" alt="Python" /><br /><sub>Python</sub></td>
-    <td align="center" width="14%"><img src="https://api.iconify.design/lucide/database.svg?color=%2387A5C2" width="38" height="38" alt="SQL" /><br /><sub>SQL</sub></td>
-    <td align="center" width="14%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/pandas/pandas-original.svg" width="38" height="38" alt="Pandas" /><br /><sub>Pandas</sub></td>
-    <td align="center" width="14%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/numpy/numpy-original.svg" width="38" height="38" alt="NumPy" /><br /><sub>NumPy</sub></td>
-    <td align="center" width="14%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/mysql/mysql-original.svg" width="38" height="38" alt="MySQL" /><br /><sub>MySQL</sub></td>
-    <td align="center" width="14%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB" /><br /><sub>MongoDB</sub></td>
-    <td align="center" width="14%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=premjavali05&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="Prem's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premjavali05&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+</p>
 
-### 02 · Modeling — Machine Learning & Vision
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=premjavali05&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="16%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/scikitlearn/scikitlearn-original.svg" width="38" height="38" alt="Scikit-learn" /><br /><sub>Scikit-learn</sub></td>
-    <td align="center" width="16%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/tensorflow/tensorflow-original.svg" width="38" height="38" alt="TensorFlow" /><br /><sub>TensorFlow</sub></td>
-    <td align="center" width="16%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/keras/keras-original.svg" width="38" height="38" alt="Keras" /><br /><sub>Keras</sub></td>
-    <td align="center" width="16%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/opencv/opencv-original.svg" width="38" height="38" alt="OpenCV" /><br /><sub>OpenCV</sub></td>
-    <td align="center" width="16%"><img src="https://api.iconify.design/lucide/scan-eye.svg?color=%2387A5C2" width="38" height="38" alt="Computer Vision" /><br /><sub>Computer Vision</sub></td>
-    <td align="center" width="16%"><img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%2387A5C2" width="38" height="38" alt="Feature Engineering" /><br /><sub>Feature Engineering</sub></td>
-  </tr>
-</table>
+### The contribution trail
 
-### 03 · Intelligence — Generative AI & NLP
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/premjavali05/premjavali05/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/premjavali05/premjavali05/output/github-snake.svg" />
+    <img alt="Animated snake consuming my GitHub contribution graph" src="https://raw.githubusercontent.com/premjavali05/premjavali05/output/github-snake.svg" />
+  </picture>
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="14%"><img src="https://api.iconify.design/lucide/message-circle.svg?color=%2387A5C2" width="38" height="38" alt="NLP" /><br /><sub>NLP</sub></td>
-    <td align="center" width="14%"><img src="https://api.iconify.design/lucide/sparkles.svg?color=%2387A5C2" width="38" height="38" alt="LLM APIs" /><br /><sub>LLM APIs</sub></td>
-    <td align="center" width="14%"><img src="https://api.iconify.design/lucide/code-2.svg?color=%2387A5C2" width="38" height="38" alt="Prompt Engineering" /><br /><sub>Prompt Engineering</sub></td>
-    <td align="center" width="14%"><img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23F97316" width="38" height="38" alt="Mistral AI" /><br /><sub>Mistral AI</sub></td>
-    <td align="center" width="14%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/huggingface/huggingface-original.svg" width="38" height="38" alt="Hugging Face" /><br /><sub>Hugging Face</sub></td>
-    <td align="center" width="14%"><img src="https://api.iconify.design/lucide/scan-text.svg?color=%2387A5C2" width="38" height="38" alt="OCR" /><br /><sub>OCR</sub></td>
-    <td align="center" width="14%"><img src="https://api.iconify.design/lucide/clipboard-check.svg?color=%2387A5C2" width="38" height="38" alt="Evaluation" /><br /><sub>Evaluation</sub></td>
-  </tr>
-</table>
+## `07` &nbsp; A little more about how I build
 
-### 04 · Delivery — Apps, APIs & BI
+- **Start with the problem.** Understand the user and the constraints before choosing a model or framework.
+- **Make experiments measurable.** Look beyond accuracy; check precision, recall, trade-offs and failure cases.
+- **Ship the workflow.** Connect the model to an interface or API so the result can be explored and tested.
+- **Keep learning in public.** Document projects, improve implementation, and make the next version better.
 
-<table>
-  <tr>
-    <td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" width="38" height="38" alt="React" /><br /><sub>React</sub></td>
-    <td align="center" width="11%"><img src="https://api.iconify.design/lucide/network.svg?color=%2387A5C2" width="38" height="38" alt="REST APIs" /><br /><sub>REST APIs</sub></td>
-    <td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/flask/flask-original.svg" width="38" height="38" alt="Flask" /><br /><sub>Flask</sub></td>
-    <td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/streamlit/streamlit-original.svg" width="38" height="38" alt="Streamlit" /><br /><sub>Streamlit</sub></td>
-    <td align="center" width="11%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" width="38" height="38" alt="Git" /><br /><sub>Git</sub></td>
-    <td align="center" width="11%"><img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23F2C811" width="38" height="38" alt="Power BI" /><br /><sub>Power BI</sub></td>
-    <td align="center" width="11%"><img src="https://api.iconify.design/lucide/chart-no-axes-column-increasing.svg?color=%2387A5C2" width="38" height="38" alt="DAX" /><br /><sub>DAX</sub></td>
-    <td align="center" width="11%"><img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23107841" width="38" height="38" alt="Excel" /><br /><sub>Excel</sub></td>
-    <td align="center" width="11%"><img src="https://api.iconify.design/simple-icons/tableau.svg?color=%231F75A8" width="38" height="38" alt="Tableau" /><br /><sub>Tableau</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <strong>Thanks for stopping by. Explore a project, share feedback, or connect.</strong><br/>
+  <a href="https://premjavali05.github.io/premjavali/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/prem-javali">LinkedIn</a> ·
+  <a href="mailto:javaliprem123@gmail.com">Email</a>
+</p>
 
-## Education
-
-| Programme | Institution | Period / Result |
-|---|---|---|
-| **M.Tech · Artificial Intelligence** | REVA University, Bengaluru | 2026–2028 · Pursuing |
-| **B.E. · Computer Science & Engineering** | Jain College of Engineering and Research, Belagavi | Completed June 2026 · **9.423/10** |
-
-## Let's connect
-
-I'm interested in connecting with people building practical AI products, exploring machine learning, and solving meaningful problems through software. I'm open to technical discussions, thoughtful collaborations, and opportunities to keep learning and building.
-
-<div align="center">
-
-[Portfolio](https://premjavali05.github.io/premjavali/) · [LinkedIn](https://www.linkedin.com/in/prem-javali) · [GitHub](https://github.com/premjavali05) · [LeetCode](https://leetcode.com/u/Prem_Javali/)
-
-<sub>Thanks for visiting. Explore a project, open an issue, or reach out — I'd love to hear what you're building.</sub>
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:0F172A,48:1E3A8A,100:0891B2" width="100%" alt="Decorative footer wave" />
+</p>
