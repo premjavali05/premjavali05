@@ -49,8 +49,6 @@ I care about more than getting a model to run. I want to understand what it gets
 
 ## `02` &nbsp; Selected work
 
-These are the five projects I'd like you to see first — in the order I want them featured.
-
 <table>
   <tr>
     <td width="50%" valign="top">
